@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0078D4,100:00D2FF&height=220&section=header&text=Sumit%20Kundu&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descSize=18&descAlignY=60&font=Outfit&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0078D4,100:00D2FF&height=200&section=header&text=Sumit%20Kundu&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=Senior%20DevSecOps%20%26%20Cloud%20Architect&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=780&lines=Senior+DevSecOps+Engineer+%26+Cloud+Solutions+Architect;Azure+Landing+Zone+%7C+DevSecOps+%7C+Migration+%26+FinOps" alt="Typing SVG 1" />
